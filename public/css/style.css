@@ -1032,4 +1032,8 @@ video {
   .md\:grid-cols-3 {
     grid-template-columns: repeat(3, minmax(0, 1fr));
   }
+<<<<<<< HEAD
 }
+=======
+}
+>>>>>>> b2e6ffb838a73c15a3ea7efbe68ab068b4f35aaf

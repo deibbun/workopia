@@ -1,6 +1,15 @@
+<<<<<<< HEAD
 /vendor
 /node_modules
 /config/db.php
 .env
 .vscode
 .DS_Store
+=======
+/vendor
+/node_modules
+/config/db.php
+.env
+.vscode
+.DS_Store
+>>>>>>> b2e6ffb838a73c15a3ea7efbe68ab068b4f35aaf
