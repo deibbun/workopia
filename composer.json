@@ -1,0 +1,14 @@
+{
+    "name": "deibbun/workopia",
+    "description": "A simple PHP framework for building web applications.",
+    "authors": [{
+        "name": "Doug Houser",
+        "email": "jdbinkley6@gmail.com"
+    }],
+    "autoload": {
+        "psr-4": {
+            "Framework\\": "Framework/",
+            "App\\": "App"
+        }
+    }
+}
