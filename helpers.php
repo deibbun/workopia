@@ -35,10 +35,11 @@ function load_view($name, $data = []) {
  * @param string $name
  * @return void
  */
-function load_partial($name) {
+function load_partial($name, $data = []) {
     $partial_path = base_path("App/views/partials/{$name}.php");
 
     if (file_exists($partial_path)) {
+        extract($data);
         require $partial_path;
     } else {
         http_response_code(404);
@@ -77,4 +78,26 @@ function inspect_and_die($var) {
  */
 function format_money($amount) {
     return '$' . number_format($amount, 2);
+}
+
+/**
+ * Sanitize input data
+ * 
+ * @param string $dirty
+ * @return string
+ */
+function sanitize($dirty) {
+    return filter_var(trim($dirty), FILTER_SANITIZE_SPECIAL_CHARS);
+}
+
+/**
+ * Location to redirect to
+ * 
+ * @param string $uri
+ * @return void
+ */
+function redirect($uri){
+
+    header("Location: {$uri}");
+
 }

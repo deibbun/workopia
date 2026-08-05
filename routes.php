@@ -1,11 +1,16 @@
 <?php
 
-// $router->get('/', 'controllers/home.php');
-// $router->get('/listings', 'controllers/listings/index.php');
-// $router->get('/listings/details', 'controllers/listings/details.php');
-// $router->get('/listings/create', 'controllers/listings/create_listing.php');
-
 $router->get('/', 'HomeController@index');
 $router->get('/listings', 'ListingController@index');
-$router->get('/listings/details', 'ListingController@details');
 $router->get('/listings/create', 'ListingController@create');
+$router->get('/listings/edit/{id}', 'ListingController@edit');
+$router->get('/listings/details/{id}', 'ListingController@details');
+$router->get('/auth/register', 'UserController@create');
+$router->get('/auth/login', 'UserController@login');
+
+$router->post('/listings', 'ListingController@store');
+$router->post('/auth/register', 'UserController@store');
+
+$router->put('/listings/{id}', 'ListingController@update');
+
+$router->delete('listings/details/{id}', 'ListingController@destroy');

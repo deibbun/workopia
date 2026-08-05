@@ -7,6 +7,7 @@
         <p class="text-center text-2xl mb-4">
             <?= $message ?? 'An unexpected error occurred.' ?>
         </p>
+        <a href="/listings" class="block text-center">Go Back to Listings</a>
     </div>
 </section>
 
